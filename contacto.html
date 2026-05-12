@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admisiones | Centro Universitario ALNAYA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="cualnaya.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-dark">
+
+    <header>
+        <div class="container header-flex">
+            <div class="brand">
+                <a href="index.html">
+                    <img src="cualnaya.png" alt="Logo ALNAYA" class="logo">
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html#inicio">Inicio</a></li>
+                    <li><a href="index.html#oferta">Oferta Académica</a></li>
+                    <li><a href="index.html#modelo">Modelo Virtual</a></li>
+                    <li><a href="contacto.html" class="btn-cta-small">Inscríbete</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container contact-page">
+        <div class="contact-grid">
+            
+            <div class="contact-info">
+                <span class="badge-gold">INSCRIPCIONES ABIERTAS</span>
+                <h1>Da el primer paso a tu <span class="gold-text">éxito</span></h1>
+                <p>Completa el formulario y un asesor académico se comunicará contigo para iniciar tu proceso de inscripción en nuestra modalidad virtual.</p>
+                
+                <div class="info-list">
+                    <div class="info-item">
+                        <i class="fas fa-check-circle gold-text"></i>
+                        <div>
+                            <strong>Validez Oficial SEP</strong>
+                            <p>Todos nuestros programas cuentan con RVOE Federal.</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock gold-text"></i>
+                        <div>
+                            <strong>Atención Inmediata</strong>
+                            <p>Lunes a Viernes: 9:00 AM - 7:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-laptop-house gold-text"></i>
+                        <div>
+                            <strong>Campus Virtual</strong>
+                            <p>Estudia desde cualquier parte del país.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <form class="main-form">
+                    <h3>Solicitud de Información</h3>
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="whatsapp">WhatsApp</label>
+                        <input type="tel" id="whatsapp" placeholder="10 dígitos" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" placeholder="correo@ejemplo.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="carrera">Carrera de interés</label>
+                        <select id="carrera">
+                            <option value="" disabled selected>Selecciona una opción</option>
+                            <option value="pedagogia">Licenciatura en Pedagogía</option>
+                            <option value="derecho">Licenciatura en Derecho</option>
+                            <option value="administracion">Licenciatura en Administración</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-gold block">Enviar mi solicitud</button>
+                    <p class="form-note">Al enviar, aceptas nuestro aviso de privacidad.</p>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="main-footer">
+    <div class="container footer-centered-content">
+        <!-- Logo Central -->
+        <div class="footer-logo-block" data-aos="fade-up">
+            <img src="cualnaya.png" alt="Centro Universitario ALNAYA" class="footer-logo">
+            <p class="footer-tagline">Excelencia Educativa Virtual con Validez Oficial SEP</p>
+        </div>
+
+        <!-- Navegación Centrada -->
+        <nav class="footer-nav-centered" data-aos="fade-up" data-aos-delay="100">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#oferta">Oferta Académica</a></li>
+                <li><a href="#modelo">Modelo Virtual</a></li>
+                <li><a href="contacto.html">Admisiones</a></li>
+            </ul>
+        </nav>
+
+        <!-- Contacto e Iconos -->
+        <div class="footer-contact-centered" data-aos="fade-up" data-aos-delay="200">
+            <div class="contact-details">
+                <span><i class="fas fa-envelope"></i> informes@alnaya.edu.mx</span>
+                <span class="divider">|</span>
+                <span><i class="fab fa-whatsapp"></i> Contactar un asesor</span>
+            </div>
+            
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Barra Inferior de Derechos -->
+    <div class="footer-copyright">
+        <div class="container">
+            <p>&copy; 2026 Centro Universitario ALNAYA. Todos los derechos reservados.</p>
+            <p><a href="#">Aviso de Privacidad</a> | <a href="#">Términos y Condiciones</a></p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
